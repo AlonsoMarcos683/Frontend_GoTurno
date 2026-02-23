@@ -1,2 +1,4 @@
 # Frontend_GoTurno
-React + Vite
+npm install
+
+npm run dev
