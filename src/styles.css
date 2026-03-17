@@ -1,11 +1,10 @@
 :root{
-  /* Paleta estilo institucional */
   --imss-green: #006F3C;
   --imss-green-2: #0B8A50;
   --imss-soft: #E9F6EF;
 
-  --bg: #EEF3F6;        /* fondo gris claro */
-  --card: #FFFFFF;      /* tarjetas blancas */
+  --bg: #EEF3F6;        
+  --card: #FFFFFF;      
   --text: #0F172A;
   --muted: #64748B;
   --border: #D9E3EC;
@@ -24,7 +23,7 @@ body{
   background: var(--bg);
 }
 
-/* ===== Layout ===== */
+
 .app{
   min-height: 100vh;
   display: flex;
@@ -52,7 +51,7 @@ body{
   font-size: 13px;
 }
 
-/* ===== Topbar (verde) ===== */
+
 .topbar{
   background: linear-gradient(90deg, var(--imss-green), #0A7E47);
   color: #fff;
@@ -126,7 +125,7 @@ body{
   box-shadow: 0 0 0 4px rgba(183,247,208,.16);
 }
 
-/* ===== Cards ===== */
+
 .card{
   background: var(--card);
   border: 1px solid var(--border);
@@ -159,7 +158,7 @@ body{
 
 .cardBody{ padding: 16px; }
 
-/* ===== Tables ===== */
+
 .tableWrap{
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
@@ -195,7 +194,7 @@ tbody tr:last-child td{ border-bottom: none; }
 .tBold{ font-weight: 1000; letter-spacing: .2px; }
 .tGreen{ color: var(--imss-green); font-weight: 1000; }
 
-/* ===== Status badges ===== */
+
 .statusPill{
   display:inline-flex;
   align-items:center;
@@ -227,7 +226,7 @@ tbody tr:last-child td{ border-bottom: none; }
 }
 .statusPill.wait .miniDot{ background:#F59E0B; }
 
-/* ===== Buttons ===== */
+
 .btnRow{
   display:flex;
   gap: 12px;
@@ -263,7 +262,7 @@ tbody tr:last-child td{ border-bottom: none; }
   border-color: rgba(239,68,68,.22);
 }
 
-/* ===== Forms ===== */
+
 .form{
   display:grid;
   gap: 10px;
@@ -295,7 +294,7 @@ tbody tr:last-child td{ border-bottom: none; }
   font-size: 13px;
 }
 
-/* ===== Grids ===== */
+
 .grid2{
   display:grid;
   grid-template-columns: 1.35fr .65fr;
@@ -305,7 +304,7 @@ tbody tr:last-child td{ border-bottom: none; }
 
 .stack{ display:grid; gap: 18px; }
 
-/* ===== Public Next Turn (grande) ===== */
+
 .nextCard{
   background: linear-gradient(180deg, rgba(0,111,60,.12), rgba(255,255,255,.90));
   border-color: rgba(0,111,60,.25);
@@ -324,7 +323,7 @@ tbody tr:last-child td{ border-bottom: none; }
   font-weight: 1000;
   letter-spacing: 2px;
   line-height: 1;
-  font-size: 140px; /* GRANDE como tu imagen */
+  font-size: 140px; 
   color: #0B1C26;
 }
 
@@ -363,7 +362,7 @@ tbody tr:last-child td{ border-bottom: none; }
   box-shadow: 0 0 0 6px rgba(14,165,233,.15);
 }
 
-/* ===== Video ===== */
+
 .videoBox{
   width:100%;
   aspect-ratio: 4/3;
@@ -394,7 +393,7 @@ tbody tr:last-child td{ border-bottom: none; }
   font-weight: 900;
 }
 
-/* ===== Kiosco ===== */
+
 .kioskGrid{
   display:grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -402,6 +401,9 @@ tbody tr:last-child td{ border-bottom: none; }
 }
 
 .serviceCard{
+    width: 100%;
+  text-align: left;
+  font: inherit;
   padding: 18px;
   border-radius: var(--radius);
   border: 1px solid rgba(0,111,60,.18);
@@ -421,8 +423,11 @@ tbody tr:last-child td{ border-bottom: none; }
   font-weight: 650;
   font-size: 13px;
 }
+.serviceCard:disabled{
+  cursor: not-allowed;
+}
 
-/* ===== Panels special ===== */
+
 .panel2{
   display:grid;
   grid-template-columns: 1.2fr .8fr;
@@ -462,7 +467,7 @@ tbody tr:last-child td{ border-bottom: none; }
   font-size: 22px;
 }
 
-/* ===== Admin ===== */
+
 .adminGrid{
   display:grid;
   grid-template-columns: 320px 1fr;
@@ -509,7 +514,6 @@ tbody tr:last-child td{ border-bottom: none; }
   max-width: 420px;
 }
 
-/* ===== Responsive ===== */
 @media (max-width: 1020px){
   .grid2{ grid-template-columns: 1fr; }
   .panel2{ grid-template-columns: 1fr; }
@@ -530,3 +534,111 @@ tbody tr:last-child td{ border-bottom: none; }
   font-weight: 700;
   line-height: 1.8;
 }
+
+/* ==========================
+   TICKET 
+   ========================== */
+
+@media print {
+
+  body {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #fff !important;
+  }
+
+ 
+  .app, .container {
+    margin: 0 !important;
+    padding: 0 !important;
+    min-height: auto !important;
+  }
+
+  
+  .printOnly { display: block !important; }
+  .noPrint { display: none !important; }
+
+
+  * {
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+}
+
+@page {
+  size: 58mm auto;
+  margin: 0;
+}
+
+
+.printWrap {
+  content: "";
+  display: block;
+  height: 20mm;
+  background: #fff;
+  
+  width: 58mm;
+  margin: 10px auto;
+  padding: 6mm 4mm;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  color: #000;
+}
+
+
+@media print {
+  .printWrap {
+    width: 58mm !important;
+    margin: 0 !important;
+    padding: 4mm 3mm !important;
+  }
+}
+
+
+.printTitle {
+  text-align: center;
+  font-size: 16px;
+  font-weight: 900;
+  margin: 0;
+}
+
+.printSub {
+  text-align: center;
+  font-size: 11px;
+  margin: 2px 0 6px 0;
+}
+
+.printLine {
+  border-top: 1px dashed #000;
+  margin: 6px 0;
+}
+
+.printBig {
+  text-align: center;
+  font-size: 34px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  margin: 6px 0;
+}
+
+.printRow {
+  font-size: 12px;
+  margin: 3px 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.printRow b { font-weight: 900; }
+
+.printNote {
+  margin-top: 8px;
+  font-size: 11px;
+  text-align: center;
+}
+
+.printFoot {
+  margin-top: 8px;
+  font-size: 11px;
+  text-align: center;
+}
+

@@ -1,0 +1,21 @@
+export const VENTANILLAS = [
+  { id: "Mesa 1", tipo: "Mesa", titular: "Maria de los Angeles", oficina: "Afiliación", actividad: "Promoción de Trabajador Independiente / Personas trabajadoras del hogar" },
+  { id: "Mesa 2", tipo: "Mesa", titular: "Ana Patricia Huerta", oficina: "Afiliación", actividad: "Promoción de Trabajador Independiente / Personas trabajadoras del hogar" },
+  { id: "Mesa 3", tipo: "Mesa", titular: "Carlos Aurelio Sandoval Olivier", oficina: "Afiliación", actividad: "Jefe de Departamento Afiliación Vigencia" },
+  { id: "Mesa 4", tipo: "Mesa", titular: "Diego Ramirez Nuñez", oficina: "Afiliación", actividad: "Jefe de Oficina de Afiliación" },
+  { id: "Mesa 5", tipo: "Mesa", titular: "Liset Sánchez Cosme", oficina: "Vigencia", actividad: "Jefe de Oficina de Vigencia" },
+  { id: "Mesa 6", tipo: "Mesa", titular: "Rosa Esther Recenos Herrera", oficina: "Clasificación de Empresas", actividad: "Jefe de Oficina de Clasificación de Empresas" },
+  { id: "Mesa 7", tipo: "Mesa", titular: "Luis Alejandro Perez de Jesus", oficina: "Clasificación de Empresas", actividad: "Promotor de la correcta clasificación de las empresas" },
+
+  { id: "Ventanilla 1", tipo: "Ventanilla", titular: "Gabriela Carrera Salazar", oficina: "Afiliación", actividad: "Promotor de Servicios Digitales" },
+  { id: "Ventanilla 2", tipo: "Ventanilla", titular: "Ignacio Palma Salas", oficina: "Vigencia", actividad: "Asignación de Números de Seguridad Social (NSS)" },
+  { id: "Ventanilla 3", tipo: "Ventanilla", titular: "Jose Ramon Gutierrez Martinez", oficina: "Afiliación", actividad: "Altas Patronales" },
+  { id: "Ventanilla 4", tipo: "Ventanilla", titular: "Nidia Tamez Antonio", oficina: "Afiliación", actividad: "Cambios o Modificaciones Patronales" },
+  { id: "Ventanilla 5", tipo: "Ventanilla", titular: "Cristina Nayeli Cervantes Contreras", oficina: "Afiliación", actividad: "Firma Digital / Marcas de Pensión" },
+  { id: "Ventanilla 6", tipo: "Ventanilla", titular: "Veronica Arias Trujillo", oficina: "Vigencia", actividad: "Transferencia de Semanas Cotizadas" },
+  { id: "Ventanilla 7", tipo: "Ventanilla", titular: "Luis Xavier Flora Romero", oficina: "Vigencia", actividad: "Semanas Cotizadas / Aclaración de Semanas Cotizadas" },
+  { id: "Ventanilla 8", tipo: "Ventanilla", titular: "Nora Ivonne", oficina: "Afiliación", actividad: "Corrección de Datos del Asegurado" },
+  { id: "Ventanilla 9", tipo: "Ventanilla", titular: "Luis Enrique Fragoso Briseño", oficina: "Afiliación", actividad: "Corrección de Datos del Asegurado" },
+  { id: "Ventanilla 10", tipo: "Ventanilla", titular: "Edgar Bravo Ayala", oficina: "Afiliación", actividad: "Corrección de Datos del Asegurado" },
+  { id: "Ventanilla 11", tipo: "Ventanilla", titular: "Aaron Morales Pavón", oficina: "Afiliación", actividad: "Seguros Especiales: Modalidad 40 / Modalidad 44 (etc.)" },
+];

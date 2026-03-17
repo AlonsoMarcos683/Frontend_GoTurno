@@ -66,3 +66,44 @@ button:focus-visible {
     background-color: #f9f9f9;
   }
 }
+
+@media print {
+  body {
+    margin: 0;
+  }
+
+  .printWrap {
+    width: 58mm;
+    font-family: monospace;
+    padding: 8px;
+  }
+
+  .printTitle {
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+  }
+
+  .printBig {
+    text-align: center;
+    font-size: 34px;
+    font-weight: bold;
+    margin: 12px 0;
+  }
+
+  .printRow {
+    font-size: 13px;
+    margin: 4px 0;
+  }
+
+  .printFoot {
+    text-align: center;
+    font-size: 12px;
+    margin-top: 10px;
+  }
+
+  header,
+  footer {
+    display: none !important;
+  }
+}
